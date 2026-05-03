@@ -1,0 +1,8 @@
+﻿timestamp,model,features_count,use_lag,use_actual_diff,use_rolling,min_profit_threshold,train_rmse,train_mae,val_rmse,val_mae,avg_daily_profit,total_profit,active_days
+2026-04-29 18:03:57,lightgbm,34,True,True,True,0.0,0.1720,0.0845,0.2965,0.1357,1004.67,59275.62,59
+2026-04-29 18:04:52,lightgbm,34,True,True,True,0.0,0.1720,0.0845,0.2965,0.1357,1004.67,59275.62,59
+2026-04-29 18:37:59,lightgbm,34,True,True,True,0.0,0.1720,0.0845,0.2965,0.1357,1004.67,59275.62,59
+2026-04-29 18:40:45,lightgbm,19,False,True,False,0.0,0.3621,0.2213,0.7296,0.4975,8771,12640.29,745776.95,59
+2026-04-29 18:46:03,lightgbm,19,False,True,False,0.05,0.3621,0.2213,0.7296,0.4975,8771,12640.29,745776.95,59
+2026-04-29 18:49:01,lightgbm,19,False,True,False,0.1,0.3621,0.2213,0.7296,0.4975,8828,12640.29,745776.95,59
+2026-04-29 19:34:27,lightgbm,19,False,True,False,0.1,0.3621,0.2213,0.7296,0.4975,8828,12640.29,745776.95,59
